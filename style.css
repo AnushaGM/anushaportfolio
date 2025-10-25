@@ -1,0 +1,54 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+    padding: 0;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    
+}
+.page{
+    background: linear-gradient(rgba(255, 105, 180, 0.57),rgba(128, 0, 128, 0.698));
+    height: max-content;
+
+}
+
+.navbar{
+    display: flex;
+    align-items: center;
+    height: 60px;
+    padding: 0px 100px;
+    /* background-color: rgba(53, 2, 53, 0.309); */
+    /* position: fixed; */
+    width: 100%;
+  
+}
+.logo{
+    width: 40%;
+    font-size: 30px;
+    font-weight: 60px;
+    color: purple;
+    text-shadow: 1px 1px 2px white;
+}
+.menubar{
+    width: 60%;
+    list-style: none;
+    display: flex;
+    justify-content: space-around;
+  
+    /* font-weight: bold; */
+}
+.menubar li{
+    font-size: 20px;
+      
+}
+.menubar a{
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    
+}
+.menubar a:hover{
+    color: purple;
+    text-decoration:overline;
+    text-decoration-color: purple;
+}
